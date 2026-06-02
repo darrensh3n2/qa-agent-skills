@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "atlassian": {
+      "type": "http",
+      "url": "https://da-saas-experianmcp-atlassian.mn-na-live.prod-ascend-na.io/mcp/"
+    }
+  }
+}
